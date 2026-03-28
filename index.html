@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Vienna Working Recruitment – Jobs in der Reinigung in Wien</title>
+  <meta name="description" content="Vienna Working Recruitment vermittelt Jobs in der Stiegenhausreinigung, Grundreinigung und Sonderreinigung in Wien. Bewerbung auch per WhatsApp & Viber.">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --primary: #0057b8;
+      --primary-dark: #00408a;
+      --bg-light: #f5f5f5;
+      --text: #111;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: #fff;
+    }
+    header, section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+    }
+    .hero-main { flex: 1 1 320px; }
+    .hero-box {
+      flex: 1 1 280px;
+      background: var(--bg-light);
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    }
+    h1 { font-size: 2.2rem; margin: 0 0 10px; }
+    h2 { font-size: 1.7rem; margin: 0 0 15px; }
+    h3 { margin-top: 0; }
+    p { line-height: 1.5; margin: 0 0 12px; }
+    .btn, button {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 4px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+    .btn-secondary {
+      background: #fff;
+      color: var(--primary);
+      border: 1px solid var(--primary);
+    }
+    .badge {
+      display: inline-block;
+      background: #e6f0ff;
+      color: var(--primary-dark);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+    }
+    .highlight {
+      background: #fff7d6;
+      padding: 6px 10px;
+      border-radius: 6px;
+      display: inline-block;
+      margin-top: 4px;
+    }
+    .grid-2 {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+    .col {
+      flex: 1 1 280px;
+    }
+    ul { padding-left: 18px; margin: 0 0 12px; }
+    li { margin-bottom: 6px; }
+    strong { font-weight: 600; }
+    .requirements {
+      background: var(--bg-light);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .steps {
+      counter-reset: step;
+      list-style: none;
+      padding-left: 0;
+    }
+    .steps li {
+      counter-increment: step;
+      margin-bottom: 12px;
+      position: relative;
+      padding-left: 32px;
+    }
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 0.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+    }
+    .contact-box {
+      background: var(--bg-light);
+      border-radius: 10px;
+      padding: 20px;
+    }
+    .contact-line {
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+    .contact-line span {
+      font-weight: 600;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 700px) {
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-main">
+    <span class="badge">Jobs in der Reinigung in Wien</span>
+    <h1>Dein Job in der Reinigung – schnell, fair und ohne komplizierte Bewerbung.</h1>
+    <p>Vienna Working Recruitment vermittelt dir Jobs in der Stiegenhausreinigung, Grundreinigung und Sonderreinigung in Wien und Umgebung.</p>
+    <p class="highlight">Bewerbung auch per <strong>WhatsApp</strong> &amp; <strong>Viber</strong> – ein kurzer Kontakt reicht.</p>
+    <p style="margin-top:16px;">
+      <a href="#bewerbung" class="btn btn-primary">Jetzt bewerben</a>
+      <a href="tel:+4368181596025" class="btn btn-secondary">Direkt anrufen</a>
+    </p>
+    <p style="margin-top:10px;">
+      📞 <strong>+43 681 815 960 25</strong><br>
+      💬 WhatsApp &amp; Viber Bewerbungen willkommen
+    </p>
+  </div>
+  <div class="hero-box" id="bewerbung">
+    <h2>Schnellkontakt zur Bewerbung</h2>
+    <p>Schick uns deine Daten – wir melden uns so schnell wie möglich bei dir.</p>
+    <form action="#" method="POST">
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required style="width:100%;padding:8px;margin:4px 0 10px;border-radius:4px;border:1px solid #ccc;">
+      <label for="phone">Telefon / WhatsApp</label>
+      <input id="phone" name="phone" type="text" required style="width:100%;padding:8px;margin:4px 0 10px;border-radius:4px;border:1px solid #ccc;">
+      <label for="exp">Erfahrung in der Reinigung (optional)</label>
+      <textarea id="exp" name="exp" rows="3" style="width:100%;padding:8px;margin:4px 0 10px;border-radius:4px;border:1px solid #ccc;"></textarea>
+      <button type="submit" class="btn-primary" style="width:100%;">Bewerbung absenden</button>
+      <p style="font-size:0.8rem;margin-top:8px;">Hinweis: Du kannst dich auch direkt per WhatsApp oder Viber melden.</p>
+    </form>
+  </div>
+</header>
+
+<section>
+  <h2>Offene Jobs in der Reinigung</h2>
+  <div class="grid-2">
+    <div class="col">
+      <h3>Wir suchen laufend</h3>
+      <ul>
+        <li><strong>Stiegenhausreinigung</strong></li>
+        <li><strong>Grundreinigung</strong></li>
+        <li><strong>Sonderreinigung</strong></li>
+      </ul>
+      <p><strong>Arbeitsort:</strong> Wien und Umgebung</p>
+      <p><strong>Entlohnung:</strong> € 1.750,00 netto</p>
+      <p class="highlight">Bei Erfahrung besteht Bereitschaft, mehr zu bezahlen.</p>
+    </div>
+    <div class="col requirements">
+      <h3>Voraussetzungen</h3>
+      <ul>
+        <li><strong>Gültige Papiere für den österreichischen Arbeitsmarkt</strong><br><span style="font-size:0.9rem;">z. B. Aufenthaltstitel, Arbeitserlaubnis, EU-Bürger:in</span></li>
+        <li><strong>Zuverlässigkeit und Pünktlichkeit</strong></li>
+        <li><strong>Saubere und sorgfältige Arbeitsweise</strong></li>
+        <li><strong>Grundkenntnisse Deutsch</strong> (von Vorteil, aber nicht zwingend)</li>
+        <li><strong>Führerschein B</strong> (von Vorteil, aber keine Bedingung)</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>So einfach bewirbst du dich</h2>
+  <ul class="steps">
+    <li><strong>Kontakt aufnehmen</strong><br>Ruf uns an oder schreib uns per WhatsApp oder Viber.</li>
+    <li><strong>Kurzes Gespräch</strong><br>Wir klären Einsatzorte, Arbeitszeiten und deine Erfahrung.</li>
+    <li><strong>Jobstart</strong><br>Wenn alles passt, kannst du schnell in deinem neuen Job starten.</li>
+  </ul>
+  <p style="margin-top:16px;">
+    <a href="tel:+4368181596025" class="btn btn-primary">Jetzt anrufen</a>
+    <a href="#bewerbung" class="btn btn-secondary">Online bewerben</a>
+  </p>
+</section>
+
+<section>
+  <h2>Warum über Vienna Working Recruitment bewerben?</h2>
+  <div class="grid-2">
+    <div class="col">
+      <ul>
+        <li><strong>Spezialisiert auf Reinigung</strong> – wir vermitteln ausschließlich Jobs in der Reinigungsbranche.</li>
+        <li><strong>Schnelle Rückmeldung</strong> – wir lassen dich nicht lange warten.</li>
+        <li><strong>Faire Bezahlung</strong> – ab € 1.750 netto, mehr bei Erfahrung.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <ul>
+        <li><strong>Unkomplizierte Bewerbung</strong> – kein Lebenslauf notwendig, ein kurzer Kontakt reicht.</li>
+        <li><strong>Persönliche Betreuung</strong> – wir begleiten dich bis zum Jobstart.</li>
+        <li><strong>Jobs in Wien</strong> – Fokus auf Wien und Umgebung.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Über Vienna Working Recruitment</h2>
+  <p>Vienna Working Recruitment ist ein Vermittlungsunternehmen aus Wien, das sich ausschließlich auf Jobs in der Reinigungsbranche spezialisiert hat. Wir kennen die Anforderungen aus der Praxis und unterstützen Arbeitssuchende dabei, schnell und unkompliziert einen passenden Job zu finden.</p>
+  <p>Unser Ziel: faire Bedingungen, klare Kommunikation und ein Job, der zu deinem Leben passt.</p>
+</section>
+
+<section>
+  <h2>Kontakt & Bewerbung</h2>
+  <div class="contact-box">
+    <p class="contact-line"><span>Vienna Working Recruitment</span><br>Wien</p>
+    <p class="contact-line">📞 <span>+43 681 815 960 25</span></p>
+    <p class="contact-line">💬 <span>WhatsApp &amp; Viber Bewerbungen willkommen</span></p>
+    <p style="margin-top:10px;">Melde dich jetzt – je früher du dich meldest, desto schneller kannst du starten.</p>
+    <p style="margin-top:12px;">
+      <a href="tel:+4368181596025" class="btn btn-primary">Jetzt anrufen</a>
+      <a href="#bewerbung" class="btn btn-secondary">Online bewerben</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  © Vienna Working Recruitment – Jobs in der Reinigung in Wien
+</footer>
+
+</body>
+</html>
